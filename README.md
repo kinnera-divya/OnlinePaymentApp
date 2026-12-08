@@ -1,31 +1,27 @@
-Online Payment Application
+# Online Payment Application
 
-Project Description
+A Java-based application that demonstrates multiple payment methods using Core Java and Object-Oriented Programming concepts.
 
-The Online Payment Application is a Core Java console-based project that allows users to make payments using two different payment methods: UPI and Debit/Credit Card.
+## Features
+- UPI Payment
+- Card Payment
+- Payment amount validation
+- Multiple payment options
 
-This project demonstrates important Object-Oriented Programming (OOP) concepts in Java, such as Abstraction, Inheritance, Polymorphism, and Method Overriding.
+## Technologies
+- Java
+- Eclipse IDE
 
-Technologies Used
+## Concepts Used
+- Abstraction
+- Inheritance
+- Polymorphism
+- Method Overriding
 
-Java
+## How to Run
+1. Import the project into Eclipse.
+2. Open `Main.java`.
+3. Right-click and select **Run As → Java Application**.
 
-Eclipse IDE
-
-Object-Oriented Programming (OOP)
-
-Features
-
-Choose a payment method (UPI or Card).
-
-Enter the payment amount.
-
-Perform UPI payment.
-
-Perform Card payment.
-
-Validate the payment amount.
-
-Display payment details.
-
-Display payment success message for demo transactions.
+## Note
+This project is developed for learning purposes and does not process real financial transactions.
